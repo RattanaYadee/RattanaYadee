@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">
+  <strong>🌸 Rattana - About Me</strong>
+</h1>
 
-<!--
-**RattanaYadee/RattanaYadee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there! I’m **@RattanaYadee** 👋  
+A curious mind always looking for better, cleaner, and smarter ways to code ✨  
 
-Here are some ideas to get you started:
+## 💻 What I Love
+- Building beautiful and functional UIs with **React**, **TypeScript**, **HTML**, and **CSS**
+- Learning new tech and improving every day
+- Collaborating and sharing ideas 💬
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Exploring
+📚 Frontend magic, and soon diving into backend & AI/ML to become a more well-rounded developer.  
+
+---
+
+## 📫 Let’s Connect
+💬 I’m always up for collaboration or learning something new!  
+📧 You can reach me at: **rattanamonpree@gmail.com**
